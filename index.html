@@ -1,9 +1,13 @@
+
 <!DOCTYPE html>
 <html>
 
 <head>
     <title>Sumit Sharma CV</title>
     <link rel="stylesheet" type="text/css" href="mystyle.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -28,7 +32,7 @@
 
         h1 {
             font-size: 32px;
-            margin: 0px;
+            margin: 0;
             color: #333333;
         }
 
@@ -63,7 +67,7 @@
         .underline {
             text-decoration: underline;
         }
-        
+
         .links {
             text-align: center;
             margin-bottom: 30px;
@@ -72,67 +76,167 @@
             border-radius: 4px;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
-        
+
         .links a {
             display: inline-block;
-            margin-right: 10px;
+            margin: 5px 10px;
             color: #336699;
             text-decoration: none;
             font-weight: bold;
         }
-        
+
         .links a:hover {
             text-decoration: underline;
         }
+
+        /* Name and animated pentagon */
+
+        .name-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 25px;
+        }
+
+        .name-container h1 {
+            font-size: 32px;
+        }
+
+        .profile-gif {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        /* Mobile responsiveness */
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 15px;
+            }
+
+            .name-container {
+                gap: 12px;
+            }
+
+            .name-container h1 {
+                font-size: 25px;
+            }
+
+            .profile-gif {
+                width: 110px;
+                height: 110px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+        }
+
     </style>
 </head>
 
 <body>
+
     <div class="container">
-        <!-- <div class="header">
-            <h1>Sumit Sharma</h1>
-        </div> -->
+
+        <!-- Header with animated pentagon -->
+
         <div class="header">
+
             <div class="name-container">
+
                 <h1>Sumit Sharma</h1>
-                <img src= "images/pentagon_golden.gif" alt="animation" class="profile-gif">
+
+                <img
+                    src="images/pentagon_golden.gif"
+                    alt="Golden Ratio Pentagon Animation"
+                    class="profile-gif"
+                >
+
             </div>
-                
-        <div class="links">
-            <a href="links.html">Imaging</a>
-            <a href="notes.html">Speech</a>
-            <a href="signal_processing_basics.html">Signal processing notes</a>
-            <a href="ml_fundamentals_for_advancement.html">Basic Advanced ML</a>
+
         </div>
-        
+
+        <!-- Navigation links -->
+
+        <div class="links">
+
+            <a href="links.html">Imaging</a>
+
+            <a href="notes.html">Speech</a>
+
+            <a href="signal_processing_basics.html">
+                Signal processing notes
+            </a>
+
+            <a href="ml_fundamentals_for_advancement.html">
+                Basic Advanced ML
+            </a>
+
+        </div>
+
+        <!-- Introduction -->
+
         <p>
-            Hi everyone. I completed my B.E. in Mechanical Engineering from PEC University of Technology, Chandigarh <a href="https://www.pec.ac.in/">(PEC)</a>
-            and M.Tech in Computational and Data Sciences from IISc Bangalore <a href="http://cds.iisc.ac.in">(CDS)</a>. I have around 7 years of working experience.
+            Hi everyone. I completed my B.E. in Mechanical Engineering
+            from PEC University of Technology, Chandigarh
+            <a href="https://www.pec.ac.in/">(PEC)</a>
+            and M.Tech in Computational and Data Sciences from IISc Bangalore
+            <a href="http://cds.iisc.ac.in">(CDS)</a>.
+            I have around 7 years of working experience.
         </p>
-        <h2>My Interests (Technical): </h2>
-            <p>
-                Machine Learning, AI, Medical Imaging (MRI), Parallel Programming, Data Analysis, Optimization, (ASR, TTS, EMA)
-            </p>
+
+        <!-- Technical interests -->
+
+        <h2>My Interests (Technical):</h2>
+
+        <p>
+            Machine Learning, AI, Medical Imaging (MRI),
+            Parallel Programming, Data Analysis, Optimization,
+            (ASR, TTS, EMA)
+        </p>
+
+        <!-- Other interests -->
+
         <h2>Other Interests</h2>
-            <p>
-                Yoga, Meditation, Music
-            </p>
+
+        <p>
+            Yoga, Meditation, Music
+        </p>
+
+        <!-- Contact -->
+
         <h2>Contact</h2>
-            <div class="contact">
-                <p class="underline">sumitsharma[AT]iisc.ac.in</p>
-            </div>
-        <h2>Other Profiles:</h2>
+
         <div class="contact">
+
             <p class="underline">
+                sumitsharma[AT]iisc.ac.in
+            </p>
+
+        </div>
+
+        <!-- Other profiles -->
+
+        <h2>Other Profiles:</h2>
+
+        <div class="contact">
+
+            <p class="underline">
+
                 <a href="https://scholar.google.co.in/citations?user=PG4z_4wAAAAJ&hl=en"
                    target="_blank"
                    rel="noopener noreferrer">
                     Google Scholar
                 </a>
-            </p>
-        </div>
-        
-    </div>
-</body>
 
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
 </html>
